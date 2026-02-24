@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Blog</title>
+
+  <!-- 1. Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- 2. Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Blog</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Posts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 3. Container with Cards -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Latest Blog Posts</h2>
+
+    <!-- 5. Bootstrap Grid -->
+    <div class="row g-4">
+
+      <!-- 4. Card Structure -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?1" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Web Development</h5>
+            <p class="card-text">Learn modern web design using HTML, CSS, JS and Bootstrap.</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?2" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Machine Learning</h5>
+            <p class="card-text">Explore machine learning concepts and applications.</p>
+            <a href="#" class="btn btn-success">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?3" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cyber Security</h5>
+            <p class="card-text">Understand cyber threats, hacking and protection.</p>
+            <a href="#" class="btn btn-danger">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?4" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Data Science</h5>
+            <p class="card-text">Analyze data using statistics and visualization.</p>
+            <a href="#" class="btn btn-warning">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?5" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Artificial Intelligence</h5>
+            <p class="card-text">Learn AI tools and modern automation techniques.</p>
+            <a href="#" class="btn btn-info">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://picsum.photos/400/250?6" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cloud Computing</h5>
+            <p class="card-text">Study cloud platforms like AWS and Azure.</p>
+            <a href="#" class="btn btn-secondary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 6. Footer with Social Icons -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-1">© 2026 My Blog | All Rights Reserved</p>
+    <div>
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </footer>
+
+  <!-- 1. Bootstrap JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
